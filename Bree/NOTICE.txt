@@ -1,0 +1,4 @@
+Krea 2 Character LoRA
+Base model: Krea 2 (civitai.com/models/2563920)
+Krea 2 Community License: https://license.krea.ai/krea-2-community-license
+LoRA author: TigerFan69 (github.com/TigerFan69)
